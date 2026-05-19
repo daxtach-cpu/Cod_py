@@ -1,0 +1,6 @@
+{
+  "name": "PyCoach - Apprendre Python",
+  "description": "Une plateforme interactive pour maîtriser les bases de Python avec l'aide d'un tuteur IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
